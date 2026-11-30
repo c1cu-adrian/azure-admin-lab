@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+
+# Secrets / local config
+.env
+*.pem
+*.pfx
+*.key
+secrets/
+*.local.json
+lab-run-state.json
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
