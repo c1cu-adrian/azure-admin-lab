@@ -2,6 +2,9 @@
 
 Copy `_template/` for each new lab.
 
+## Phase 0 - Baseline (do first)
+- [00-baseline](00-baseline/README.md) Sandbox guardrails: budget alerts, policy, tags, auto-shutdown, cleanup
+
 ## Phase 1 - Networking (priority 1)
 - N1 VNets, subnets, public IPs
 - N2 VNet peering and hub-and-spoke basics

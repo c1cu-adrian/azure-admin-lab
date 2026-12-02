@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars (ignored by git) and fill in. Never commit real values.
+subscription_id   = "<subscription-id>"
+alert_emails      = ["<alert-email>"]
+monthly_budget    = 100
+budget_start_date = "2026-12-01T00:00:00Z"
+enforce_policies  = false

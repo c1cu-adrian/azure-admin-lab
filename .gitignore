@@ -17,6 +17,7 @@ override.tf.json
 *.key
 secrets/
 *.local.json
+*.local.bicepparam
 lab-run-state.json
 
 # Editors / OS
