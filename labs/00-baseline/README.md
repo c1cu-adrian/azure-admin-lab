@@ -24,14 +24,14 @@ The same baseline is built four ways: Portal, Azure PowerShell, Terraform, Bicep
 - A subscription in the lab tenant where you hold Owner. Sign in with the tenant explicitly:
   - `Connect-AzAccount -Tenant <tenant-id> -Subscription <subscription-id>`
   - `az login --tenant <tenant-id>`
-- PowerShell 7, Az module, Azure CLI, Bicep, Terraform (see the Azure From Zero To Hero setup lesson).
+- PowerShell 7, Az module, Azure CLI, Bicep, Terraform
 - Placeholders used in this repo: `<tenant-id>`, `<subscription-id>`, `<alert-email>`. Never commit real values.
 
 ## Steps
 1. **Portal** - `portal.md`
-2. **Azure PowerShell** - `powershell/`
-3. **Terraform** - `terraform/`
-4. **Bicep** - `bicep/`
+2. **Azure PowerShell** - `.\powershell`
+3. **Terraform** - `.\terraform`
+4. **Bicep** - `.\bicep`
 
 Suggested order of work: Portal first to see each setting, then PowerShell, then compare with the Bicep template, then the Terraform plan.
 
@@ -50,7 +50,7 @@ The baseline stays. To remove it:
 - Bicep: delete the assignments and budget by name.
 
 ## What I got wrong / lessons learned
-_(fill in after running)_
+-While effective, the portal can be incredibly time consuming. For a one-off, the portal is fine. For quicker, repeatable deployments, using Infrastructure-as-Code (IaC) is much quicker, provided the code is dialed in. While both Bicep and Terraform have a learning curve, Bicep seems simpler while Terraform seems more extendable to non-Microsoft infrastructure.
 
 ## Notes
 - Policy assignments can take a few minutes to take effect.
